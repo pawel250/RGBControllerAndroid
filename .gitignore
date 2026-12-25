@@ -8,4 +8,10 @@ bin/*
 bin
 ./gen
 ./gen/*
-
+.gradle/
+.kotlin/
+.idea/
+build/
+local.properties
+*.iml
+*.jks

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RGBController</string>
+    <!-- Nazwa modułu Bluetooth, z którym aplikacja łączy się bez pytania -->
+    <string name="controller_device_name" translatable="false">RGBController</string>
+
+    <string name="select_device">Wybierz urządzenie</string>
+    <string name="paired_devices">Sparowane urządzenia</string>
+    <string name="other_devices">Znalezione urządzenia</string>
+    <string name="none_paired">Brak sparowanych urządzeń</string>
+    <string name="none_found">Nie znaleziono</string>
+    <string name="scan">Skanuj</string>
+    <string name="scanning">Skanowanie…</string>
+    <string name="cancel">Anuluj</string>
+
+    <string name="status_connected">Połączono z: %1$s</string>
+    <string name="status_connecting">Trwa łączenie z: %1$s</string>
+    <string name="status_disconnected">Niepołączony</string>
+
+    <string name="bt_not_available">Moduł Bluetooth jest niedostępny.</string>
+    <string name="bt_not_enabled">Bluetooth nie został włączony.</string>
+    <string name="permission_denied">Bez zgody na urządzenia w pobliżu nie można połączyć się ze sterownikiem. Zgodę można nadać w ustawieniach aplikacji.</string>
+    <string name="location_denied">Ta wersja Androida wymaga zgody na lokalizację, aby skanować urządzenia. Możesz też sparować sterownik w ustawieniach systemu.</string>
+    <string name="scan_failed">Nie udało się rozpocząć skanowania. Sprawdź, czy Bluetooth i lokalizacja są włączone.</string>
+    <string name="unable_to_connect">Nie udało się połączyć z wybranym urządzeniem.</string>
+    <string name="connection_lost">Połączenie zostało zerwane.</string>
+
+    <string name="channel_1">CH 1</string>
+    <string name="channel_2">CH 2</string>
+    <string name="power_on">Włącz</string>
+    <string name="power_off">Wyłącz</string>
+    <string name="auto_color">Auto kolor</string>
+    <string name="color_wheel">Koło kolorów</string>
+    <string name="color_bar">Nasycenie i jasność</string>
+</resources>
